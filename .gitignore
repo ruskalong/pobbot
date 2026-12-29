@@ -1,0 +1,24 @@
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local release download scratch
+dist/
+*.tar.gz
+*.zip
+*.dmg
+SHA256SUMS.txt
+
+# Environment & credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
